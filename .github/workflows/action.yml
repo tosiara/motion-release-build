@@ -17,7 +17,7 @@ jobs:
       - name: ubuntu-bionic
         run: |
             sudo apt-get update
-            sudo apt-get install -y binfmt-support qemu-user-static
+            sudo apt-get install -y binfmt-support qemu-user-binfmt
             sudo -E ./build-distro.sh "ubuntu:bionic"
       - name: Save debs
         uses: actions/upload-artifact@v4
@@ -32,7 +32,7 @@ jobs:
       - name: ubuntu-focal
         run: |
             sudo apt-get update
-            sudo apt-get install -y binfmt-support qemu-user-static
+            sudo apt-get install -y binfmt-support qemu-user-binfmt
             sudo -E ./build-distro.sh "ubuntu:focal"
       - name: Save debs
         uses: actions/upload-artifact@v4
@@ -47,7 +47,7 @@ jobs:
       - name: ubuntu-jammy
         run: |
             sudo apt-get update
-            sudo apt-get install -y binfmt-support qemu-user-static
+            sudo apt-get install -y binfmt-support qemu-user-binfmt
             sudo -E ./build-distro.sh "ubuntu:jammy"
       - name: Save debs
         uses: actions/upload-artifact@v4
@@ -62,7 +62,7 @@ jobs:
       - name: ubuntu-noble
         run: |
             sudo apt-get update
-            sudo apt-get install -y binfmt-support qemu-user-static
+            sudo apt-get install -y binfmt-support qemu-user-binfmt
             sudo -E ./build-distro.sh "ubuntu:noble"
       - name: Save debs
         uses: actions/upload-artifact@v4
@@ -77,7 +77,7 @@ jobs:
       - name: debian-buster
         run: |
             sudo apt-get update
-            sudo apt-get install -y binfmt-support qemu-user-static
+            sudo apt-get install -y binfmt-support qemu-user-binfmt
             sudo -E ./build-distro.sh "debian:buster"
       - name: Save debs
         uses: actions/upload-artifact@v4
@@ -92,7 +92,7 @@ jobs:
       - name: debian-bullseye
         run: |
             sudo apt-get update
-            sudo apt-get install -y binfmt-support qemu-user-static
+            sudo apt-get install -y binfmt-support qemu-user-binfmt
             sudo -E ./build-distro.sh "debian:bullseye"
       - name: Save debs
         uses: actions/upload-artifact@v4
@@ -107,7 +107,7 @@ jobs:
       - name: debian-bookworm
         run: |
             sudo apt-get update
-            sudo apt-get install -y binfmt-support qemu-user-static
+            sudo apt-get install -y binfmt-support qemu-user-binfmt
             sudo -E ./build-distro.sh "debian:bookworm"
       - name: Save debs
         uses: actions/upload-artifact@v4
@@ -122,7 +122,7 @@ jobs:
       - name: debian-trixie
         run: |
             sudo apt-get update
-            sudo apt-get install -y binfmt-support qemu-user-static
+            sudo apt-get install -y binfmt-support qemu-user-binfmt
             sudo -E ./build-distro.sh "debian:trixie"
       - name: Save debs
         uses: actions/upload-artifact@v4
