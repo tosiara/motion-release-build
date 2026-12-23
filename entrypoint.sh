@@ -17,7 +17,7 @@ if [[ "$PLATFORM" == *ubuntu:xenial ]]
 then
 	apt-get install -y libmysqlclient-dev
 
-elif [[ "$PLATFORM" == *ubuntu:jammy ]] || [[ "$PLATFORM" == *ubuntu:noble ]] || [[ "$PLATFORM" == *debian:bullseye ]] || [[ "$PLATFORM" == *debian:bookworm ]] || [[ "$PLATFORM" == *debian:trixie ]]
+elif [[ "$PLATFORM" == *ubuntu:jammy ]] || [[ "$PLATFORM" == *ubuntu:noble ]] || [[ "$PLATFORM" == *debian:bullseye ]] || [[ "$PLATFORM" == *debian:bookworm ]] || [[ "$PLATFORM" == *debian:trixie ]] || [[ "$PLATFORM" == *ubuntu:resolute ]]
 then
         apt-get install -y libmariadb-dev
 
